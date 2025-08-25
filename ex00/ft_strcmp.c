@@ -6,38 +6,46 @@
 /*   By: bmalca-b <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/22 13:53:42 by bmalca-b          #+#    #+#             */
-/*   Updated: 2025/08/22 14:17:05 by bmalca-b         ###   ########.fr       */
+/*   Updated: 2025/08/25 20:10:32 by bmalca-b         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_strcmp(char *s1, char *s2)
 {
-	int	i;
+	int	s1_counter;
+	int	s2_counter;
+	int	s1_value;
+	int	s2_value;
 	int	response;
 
-	i = 0;
-	while (s1[i] != '\0')
+	s1_counter = 0;
+	s2_counter = 0;
+	response = 0;
+	while (s1[s1_counter] != '\0' || s2[s2_counter] != '\0')
 	{
-		response += s1[i];
-		i++;
-	}
-	i = 0;
-	while (s2[i] != '\0')
-	{
-		response -= s2[i];
-		i++;
+		s1_value = s1[s1_counter];
+		s2_value = s2[s2_counter];
+		if (s1_value)
+			s1_counter++;
+		if (s2_value)
+			s2_counter++;
+		if (s1_value != s2_value)
+			return s1_value - s2_value;
 	}
 	return (response);
 }
 /*
 #include <unistd.h>
-int	main(void)
+#include <string.h>
+#include <stdio.h>
+int	main(int argc, char ** argv)
 {
 	int response;
 	char	out;
 	response = 0;
-	response = ft_strcmp("ABCDE","ABCDD");
-	out = response + '0';
-	write(1, &(out), 1);
+	response = ft_strcmp(argv[1],argv[2]);
+	printf("%d\n", response);
+	response = strcmp(argv[1], argv[2]);
+	printf("%d", response);
 }
 */
