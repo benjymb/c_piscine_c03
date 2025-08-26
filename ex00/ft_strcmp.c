@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bmalca-b <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: bmalca-b <bmalca-b@student.42barcelon      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/08/22 13:53:42 by bmalca-b          #+#    #+#             */
-/*   Updated: 2025/08/25 20:10:32 by bmalca-b         ###   ########.fr       */
+/*   Created: 2025/08/25 21:13:53 by bmalca-b          #+#    #+#             */
+/*   Updated: 2025/08/26 11:15:44 by bmalca-b         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ int	ft_strcmp(char *s1, char *s2)
 		if (s2_value)
 			s2_counter++;
 		if (s1_value != s2_value)
-			return s1_value - s2_value;
+			return (s1_value - s2_value);
 	}
 	return (response);
 }
